@@ -20,7 +20,7 @@ prompt_template = ChatPromptTemplate.from_template(template)
 
 def behavior(row):
     id = row["ID"]
-    behavior_path = "behavior/behavior.csv"
+    behavior_path = "behaviors/behavior.csv"
     behavior_df = pd.read_csv(behavior_path)
     behavior_row = behavior_df[behavior_df["ID"] == id]
     if behavior_row.empty:

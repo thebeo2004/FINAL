@@ -18,7 +18,7 @@ if not api_key or not str(api_key).strip():
 df = pd.read_csv("data/behavior.csv")  # lưu lại chỉ số dòng gốc
 
 # Đọc/khởi tạo kết quả hiện tại
-result_path = "behavior/behavior.csv"
+result_path = "behaviors/behavior.csv"
 process_all = False
 try:
     result_df = pd.read_csv(result_path)

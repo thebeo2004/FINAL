@@ -1,13 +1,14 @@
+#!/usr/bin/env python
+
 import os, json, re, time, ast
 import asyncio
 from collections import deque
 from datetime import datetime, timezone, timedelta
 import pandas as pd
 from dotenv import load_dotenv
-from tqdm import tqdm
 from langchain_google_genai import ChatGoogleGenerativeAI
 from prompt import prompt
-import csv
+import sys
 # code xử lý tiếp các bản ghi có prediction rỗng
 load_dotenv()
 
@@ -28,7 +29,10 @@ df = pd.read_csv("data/test.csv")
 df["id"] = df.index  # lưu lại chỉ số dòng gốc
 
 # Đọc/khởi tạo kết quả hiện tại
-result_path = "results/result1.csv"
+if len(sys.argv) > 1:
+    result_path = f"results/result{sys.argv[1]}.csv"
+else:
+    result_path = "results/result1.csv"
 process_all = False
 try:
     result_df = pd.read_csv(result_path)

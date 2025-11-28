@@ -1,5 +1,3 @@
-from asyncore import poll3
-from poplib import POP3_PORT
 import sys
 import pandas as pd
 from langchain.prompts import ChatPromptTemplate

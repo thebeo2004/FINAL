@@ -5,4 +5,4 @@ behaviors/
 vectors/
 *.pyc
 tempCodeRunnerFile.py 
-data/
+.venv
