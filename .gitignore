@@ -1,1 +1,8 @@
 .env
+results/
+data/
+behaviors/
+vectors/
+*.pyc
+tempCodeRunnerFile.py 
+data/
